@@ -1,0 +1,71 @@
+{
+  "agent_name": "HR Policy Assistant",
+  "model_used": "qwen2.5:3b",
+  "created_at": "2026-11-27T05:05:48Z",
+  "groundability": {
+    "severity": "ungroundable",
+    "supported_claims": [],
+    "unsupported_gaps": [
+      {
+        "claim": "The assistant cannot handle situations where the documents are silent on certain aspects of HR policies.",
+        "reason": "The assistant is designed to strictly follow what is explicitly supported in the provided documents, which includes addressing situations where the documents are silent on certain aspects of HR policies."
+      },
+      {
+        "claim": "The assistant can answer HR policy questions based on provided documents.",
+        "reason": "Groundability guard could not verify cited source 'Document Inventory' in the document inventory or tool registry."
+      },
+      {
+        "claim": "The assistant can handle specific edge cases such as employees on probation or those with medical exemptions.",
+        "reason": "Groundability guard could not verify cited source 'Document Inventory' in the document inventory or tool registry."
+      },
+      {
+        "claim": "The assistant can address situations where the documents are silent on certain aspects of HR policies.",
+        "reason": "Groundability guard could not verify cited source 'Document Inventory' in the document inventory or tool registry."
+      },
+      {
+        "claim": "The assistant can maintain a concise and professional tone in responses.",
+        "reason": "Groundability guard could not verify cited source 'Document Inventory' in the document inventory or tool registry."
+      },
+      {
+        "claim": "The assistant can address limitations or boundaries on types of HR policies it can address (e.g., only those related to shore staff).",
+        "reason": "Groundability guard could not verify cited source 'Document Inventory' in the document inventory or tool registry."
+      }
+    ],
+    "guard_notes": "The factory has constrained the scope to only support the topics and capabilities explicitly mentioned in the provided documents, ensuring that the assistant does not invent support for unsupported topics or capabilities. Flagged 6 unsupported gap(s) and added them to must_refuse_topics."
+  },
+  "selected_tools": [],
+  "rejected_tools": {
+    "csv_lookup": "Aborted due to ungroundable brief.",
+    "calculator": "Aborted due to ungroundable brief.",
+    "open_meteo": "Aborted due to ungroundable brief.",
+    "current_date": "Aborted due to ungroundable brief."
+  },
+  "tournament_results": [],
+  "scorecards": [
+    {
+      "iteration": 0,
+      "label": "ungroundable_aborted",
+      "total_cases": 0,
+      "passed_cases": 0,
+      "pass_rate": 0.0,
+      "avg_score": 0.0,
+      "grounded_rate": 1.0,
+      "correct_rate": 0.0,
+      "refusal_accuracy": 1.0,
+      "contract_rate": 1.0,
+      "infra_error_cases": 0,
+      "failure_counts": {},
+      "tokens_used": 0,
+      "latency_s": 0.0
+    }
+  ],
+  "iteration_logs": [],
+  "final_pass_rate": 0.0,
+  "final_avg_score": 0.0,
+  "remaining_failures": [],
+  "honest_assessment": "All 0 automated eval cases passed (0.0%). Caveat: automated evals run on a small open model (with deterministic checks + atomic LLM rubric) and may not capture every adversarial phrasing outside the generated test set.",
+  "budget_summary": {
+    "aborted": "ungroundable",
+    "total_tokens": 3174
+  }
+}

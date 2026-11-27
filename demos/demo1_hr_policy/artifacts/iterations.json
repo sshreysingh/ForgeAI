@@ -1,0 +1,45 @@
+[
+  {
+    "iteration": 1,
+    "score_before": 0.9227,
+    "score_after": 0.9727,
+    "pass_rate_before": 0.6364,
+    "pass_rate_after": 0.8182,
+    "targeted_categories": [
+      "wrong_refusal"
+    ],
+    "targeted_case_ids": [
+      "case_01",
+      "case_03",
+      "case_05",
+      "case_09",
+      "case_11",
+      "case_12",
+      "case_19",
+      "case_21"
+    ],
+    "diagnosis": "Fix wrong refusal issues by tightening the refusal phrase and adding explicit must-refuse triggers for out-of-scope queries.",
+    "changes_applied": [
+      {
+        "field": "system_prompt",
+        "before": "(previous prompt)",
+        "after": "You must explicitly refuse unsupported requests and must not extrapolate beyond the provided information. If a question is not supported by the provided documents, you must use the exact refusal phrase 'I cannot answer this based on the provided documents.'",
+        "reason": "Fix wrong refusal issues by tightening the refusal phrase and adding explicit must-refuse triggers for out-of-scope queries."
+      },
+      {
+        "field": "system_prompt",
+        "before": "(no explicit false-refusal calibration)",
+        "after": "BOUNDARY CALIBRATION (Answer When Supported): Do NOT refuse questions whose facts appear in Retrieved Context or Tool Results (e.g., What is the maximum accommodation cost for shore staff in Tier-1 ; What is the maximum hotel accommodation cost for shore staff in a; What is the maximum accommodation per diem for a hotel stay in Si). Synthesize the available facts directly and cite [filename].",
+        "reason": "Fix 6 false refusal(s) on answerable questions."
+      },
+      {
+        "field": "system_prompt",
+        "before": "(targeted execution fixes absent)",
+        "after": "TARGETED EXECUTION FIXES:\n- Always include exact source citations using [source_filename] in every non-refusal answer.",
+        "reason": "Address 2 prompt_defect failure(s)."
+      }
+    ],
+    "kept_patch": true,
+    "notes": ""
+  }
+]

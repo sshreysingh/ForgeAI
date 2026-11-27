@@ -1,0 +1,39 @@
+[
+  {
+    "iteration": 0,
+    "label": "baseline",
+    "total_cases": 22,
+    "passed_cases": 14,
+    "pass_rate": 0.6364,
+    "avg_score": 0.9227,
+    "grounded_rate": 0.9545,
+    "correct_rate": 0.6818,
+    "refusal_accuracy": 0.7273,
+    "contract_rate": 0.8636,
+    "infra_error_cases": 0,
+    "failure_counts": {
+      "wrong_refusal": 6,
+      "prompt_defect": 2
+    },
+    "tokens_used": 46758,
+    "latency_s": 719.54
+  },
+  {
+    "iteration": 1,
+    "label": "patch_v1",
+    "total_cases": 22,
+    "passed_cases": 18,
+    "pass_rate": 0.8182,
+    "avg_score": 0.9727,
+    "grounded_rate": 1.0,
+    "correct_rate": 0.8182,
+    "refusal_accuracy": 0.8182,
+    "contract_rate": 1.0,
+    "infra_error_cases": 0,
+    "failure_counts": {
+      "wrong_refusal": 4
+    },
+    "tokens_used": 50449,
+    "latency_s": 613.14
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "agent_name": "HR Policy Assistant",
+  "version": 0,
+  "prompt_style": "strict_extractive",
+  "system_prompt": "You are HR Policy Assistant. The provided documents do not support the requested brief. Refuse all unsupported requests.",
+  "retrieval_config": {
+    "chunk_size": 550,
+    "chunk_overlap": 100,
+    "top_k": 5,
+    "hybrid_alpha": 0.6,
+    "min_score": 0.06,
+    "enable_query_expansion": false
+  },
+  "selected_tools": [],
+  "rejected_tools": {
+    "csv_lookup": "Aborted due to ungroundable brief.",
+    "calculator": "Aborted due to ungroundable brief.",
+    "open_meteo": "Aborted due to ungroundable brief.",
+    "current_date": "Aborted due to ungroundable brief."
+  },
+  "output_contract": {
+    "require_citations": true,
+    "citation_format": "[source_filename]",
+    "refusal_phrase": "I cannot answer this based on the provided documents and tools.",
+    "max_words": 220,
+    "require_direct_answer_first": true,
+    "forbid_extrapolation": true
+  }
+}

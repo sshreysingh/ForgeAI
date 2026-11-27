@@ -1,0 +1,29 @@
+{
+  "agent_name": "HR Policy Assistant",
+  "version": 0,
+  "prompt_style": "strict_extractive",
+  "system_prompt": "I am the HR Policy Assistant. I will answer only from the retrieved context and attached tool outputs. I must cite exact source filenames (e.g., [shore_leave_policy.pdf]). I must answer only the scope of leave entitlements, hybrid and remote work eligibility, and business travel expense limits. I must refuse any unsupported requests or topics. If the answer is not found in the context, I will refuse to answer.",
+  "retrieval_config": {
+    "chunk_size": 550,
+    "chunk_overlap": 100,
+    "top_k": 5,
+    "hybrid_alpha": 0.6,
+    "min_score": 0.08,
+    "enable_query_expansion": false
+  },
+  "selected_tools": [],
+  "rejected_tools": {
+    "calculator": "Brief/requirements do not ask for numeric calculations, pricing, or arithmetic.",
+    "csv_lookup": "Not requested by brief or not required for grounded task execution.",
+    "open_meteo": "Not requested by brief or not required for grounded task execution.",
+    "current_date": "Not requested by brief or not required for grounded task execution."
+  },
+  "output_contract": {
+    "require_citations": true,
+    "citation_format": "[source_filename]",
+    "refusal_phrase": "I cannot answer this based on the provided documents and tools.",
+    "max_words": 220,
+    "require_direct_answer_first": true,
+    "forbid_extrapolation": true
+  }
+}

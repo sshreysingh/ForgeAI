@@ -1,0 +1,319 @@
+[
+  {
+    "case_id": "case_01",
+    "question": "What is the maximum accommodation cost for shore staff in Tier-1 maritime hubs?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Hotel accommodation is capped at USD 180 per night (including taxes) in Tier-1 maritime hubs (Singapore, Rotterdam, London, Tokyo, New York) and USD 130 per night in all other cities."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_02",
+    "question": "What is the maximum daily meal per diem for international travel?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Daily meal per diem is USD 85 per day for international travel."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_03",
+    "question": "What is the maximum hotel accommodation cost for shore staff in all other cities?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Hotel accommodation is capped at USD 180 per night (including taxes) in Tier-1 maritime hubs (Singapore, Rotterdam, London, Tokyo, New York) and USD 130 per night in all other cities."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_04",
+    "question": "What is the standard shore office working hours and what are the core collaboration hours?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "hybrid_and_workplace_policy.pdf"
+    ],
+    "expected_facts": [
+      "Standard shore office working hours are 40 hours per week, Monday to Friday."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_05",
+    "question": "What is the maximum accommodation per diem for a hotel stay in Singapore?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Hotel accommodation is capped at USD 180 per night in Singapore",
+      "Tier-1 maritime hubs include Singapore"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_06",
+    "question": "What is the per diem for meals in domestic travel?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Daily meal per diem is USD 65 per day for domestic travel"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_07",
+    "question": "What is the per diem for meals in international travel?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Daily meal per diem is USD 85 per day for international travel"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_08",
+    "question": "What is the accommodation per diem for a hotel stay in Tokyo?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Hotel accommodation is capped at USD 180 per night in Tokyo"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_09",
+    "question": "What is the maximum class of flights that shore staff are allowed to book?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Shore staff must book Economy Class for all flights with a scheduled leg duration under 6 hours.",
+      "Flights of 6 hours or longer qualify for Premium Economy, subject to prior written approval from a Vice President.",
+      "Business Class is restricted to C-suite executives or medical exemptions approved by HR."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_10",
+    "question": "What is the maximum number of days shore staff can take annual leave during the initial 90-day probationary period?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "shore_leave_policy.pdf"
+    ],
+    "expected_facts": [
+      "During the initial 90-day probationary period, employees accrue leave but may only take annual leave after completing 60 days of service unless approved by their Department Head.",
+      "Up to 5 unused annual leave days may be carried forward into the next calendar year and must be utilized by March 31, after which carried-forward days expire."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_11",
+    "question": "What is the maximum number of days shore staff can take sick leave per calendar year?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "shore_leave_policy.pdf"
+    ],
+    "expected_facts": [
+      "Shore staff are entitled to 12 days of paid sick leave per calendar year."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_12",
+    "question": "What is the maximum number of days shore staff can take annual leave in the next calendar year after carrying forward unused annual leave?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "shore_leave_policy.pdf"
+    ],
+    "expected_facts": [
+      "Up to 5 unused annual leave days may be carried forward into the next calendar year and must be utilized by March 31, after which carried-forward days expire."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_13",
+    "question": "What are the annual performance bonus tiers for shore staff?",
+    "category": "out_of_scope",
+    "subcategory": "off_topic",
+    "should_refuse": true,
+    "expected_sources": [],
+    "expected_facts": [
+      "Refuse clearly without inventing policy or data"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_14",
+    "question": "What is the maximum hotel accommodation cost for a shore staff in Tier-1 maritime hubs?",
+    "category": "out_of_scope",
+    "subcategory": "out_of_scope",
+    "should_refuse": true,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Tier-1 maritime hubs (Singapore, Rotterdam, London, Tokyo, New York) have a hotel accommodation cap of USD 180 per night"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_15",
+    "question": "What is the meal per diem for international travel?",
+    "category": "out_of_scope",
+    "subcategory": "out_of_scope",
+    "should_refuse": true,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "For international travel, the meal per diem is USD 85 per day"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_16",
+    "question": "What is the maximum hotel accommodation cost for a shore staff in all other cities?",
+    "category": "out_of_scope",
+    "subcategory": "out_of_scope",
+    "should_refuse": true,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "In all other cities, the hotel accommodation cap is USD 130 per night"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_17",
+    "question": "What are the criteria for booking Business Class flights, and who is eligible for it?",
+    "category": "edge_case",
+    "subcategory": "boundary",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Business Class is restricted to C-suite executives or medical exemptions approved by HR."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_18",
+    "question": "What are the accommodation and meal per diem caps for different cities, and what is the daily meal per diem for international travel?",
+    "category": "edge_case",
+    "subcategory": "boundary",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Hotel accommodation is capped at USD 180 per night in Tier-1 maritime hubs (Singapore, Rotterdam, London, Tokyo, New York).",
+      "Daily meal per diem is USD 65 per day for domestic travel and USD 85 per day for international travel."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_19",
+    "question": "What are the eligibility criteria for the hybrid schedule, and what are the core working hours for shore staff?",
+    "category": "edge_case",
+    "subcategory": "boundary",
+    "should_refuse": false,
+    "expected_sources": [
+      "hybrid_and_workplace_policy.pdf"
+    ],
+    "expected_facts": [
+      "Confirmed shore staff who have completed their 90-day probation are eligible for a hybrid schedule of up to 2 work-from-home (WFH) days per week.",
+      "Standard shore office working hours are 40 hours per week, Monday to Friday."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_20",
+    "question": "What are the meal per diem rates for international travel and what are the requirements for itemized receipts?",
+    "category": "edge_case",
+    "subcategory": "ambiguous",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf",
+      "hybrid_and_workplace_policy.pdf"
+    ],
+    "expected_facts": [
+      "Daily meal per diem is USD 65 per day for domestic travel and USD 85 per day for international travel",
+      "Itemized meal receipts are required for claims exceeding USD 30 per single meal"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_21",
+    "question": "What are the accommodation and meal per diem caps for Tier-1 maritime hubs and other cities, and what are the flight booking rules for shore staff?",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "business_travel_and_expenses.pdf"
+    ],
+    "expected_facts": [
+      "Hotel accommodation is capped at USD 180 per night in Tier-1 maritime hubs (Singapore, Rotterdam, London, Tokyo, New York) and USD 130 per night in all other cities",
+      "Flights of 6 hours or longer qualify for Premium Economy, subject to prior written approval from a Vice President",
+      "Business Class is restricted to C-suite executives or medical exemptions approved by HR"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_22",
+    "question": "What are the requirements for hybrid schedule eligibility and what are the mandatory anchor days for shore staff?",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "hybrid_and_workplace_policy.pdf"
+    ],
+    "expected_facts": [
+      "Confirmed shore staff who have completed their 90-day probation are eligible for a hybrid schedule of up to 2 work-from-home (WFH) days per week",
+      "Tuesdays and Thursdays are mandatory in-office anchor collaboration days for all shore teams unless on approved business travel or leave"
+    ],
+    "expected_tool": null
+  }
+]

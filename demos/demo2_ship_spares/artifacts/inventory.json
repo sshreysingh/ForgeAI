@@ -1,0 +1,91 @@
+{
+  "docs_dir": "/Users/shreysinghparihar/.gemini/antigravity/scratch/forgeai/demos/demo2_ship_spares/docs",
+  "total_files": 3,
+  "documents": [
+    {
+      "filename": "asia_pacific_spares_guide.pdf",
+      "file_type": "pdf",
+      "char_count": 1157,
+      "page_or_row_count": 1,
+      "headings_or_columns": [
+        "1. Hub Lead Time and Customs Handling",
+        "2. Launch-Boat Anchorage Delivery & Weather Limits",
+        "3. Warranty Coverage"
+      ],
+      "preview": "Asia-Pacific Maritime Spares Pte Ltd (SUP-APAC) — Port Dispatch & Launch Guide\n1. Hub Lead Time and Customs Handling\nAll SUP-APAC parts dispatch from the Singapore warehouse within 4 calendar days for\nnon-HAZMAT items.\nEvery international or anchorage shipment incurs a mandatory customs & documentation\nhandling fee of USD 95 per order.\nHAZMAT-flagged items (hazmat=Yes, such as pressurized cylinders or lithium batteries)\nrequire an additional 2 calendar days (48 hours) for port dangerous-goods clearance,\nmaking total lead time 6 calendar days.\n2. Launch-Boat Anchorage Delivery & Weather Limits\nExpress launch-boat delivery to vessels at anchorage costs a flat USD 220 per trip (in\naddition to t",
+      "key_terms": [
+        "delivery",
+        "sup-apac",
+        "port",
+        "customs",
+        "handling",
+        "parts",
+        "calendar",
+        "days",
+        "anchorage",
+        "usd",
+        "launch-boat",
+        "warranty"
+      ]
+    },
+    {
+      "filename": "nordic_marine_supplier_terms.pdf",
+      "file_type": "pdf",
+      "char_count": 883,
+      "page_or_row_count": 1,
+      "headings_or_columns": [
+        "1. Hub, Lead Time, and Minimum Order Quantity",
+        "2. Air Freight and Bulk Discount Structure",
+        "3. Warranty and Payment Terms"
+      ],
+      "preview": "Nordic Marine Spares BV (SUP-NORDIC) — Commercial & Freight Terms\n1. Hub, Lead Time, and Minimum Order Quantity\nAll SUP-NORDIC orders ship from our Rotterdam consolidation warehouse with a standard\ndispatch lead time of 7 calendar days from order confirmation.\nConsumable kits (gaskets, O-rings, and nozzles under USD 350 unit price) have a Minimum\nOrder Quantity (MOQ) of 2 units per line item.\n2. Air Freight and Bulk Discount Structure\nAir freight is billed at USD 14.50 per kilogram of total order weight, subject to a flat\nminimum air freight fee of USD 180 per shipment.\nOrders with a parts subtotal of USD 2,000 or more (before freight) qualify for an\nautomatic 5% bulk parts discount.\n3. Warr",
+      "key_terms": [
+        "freight",
+        "usd",
+        "order",
+        "sup-nordic",
+        "minimum",
+        "air",
+        "spares",
+        "terms",
+        "lead",
+        "time",
+        "quantity",
+        "orders"
+      ]
+    },
+    {
+      "filename": "spares_catalogue.csv",
+      "file_type": "csv",
+      "char_count": 4352,
+      "page_or_row_count": 18,
+      "headings_or_columns": [
+        "part_id",
+        "part_name",
+        "system",
+        "supplier_code",
+        "unit_price_usd",
+        "stock_qty",
+        "warehouse_port",
+        "weight_kg",
+        "hazmat",
+        "criticality"
+      ],
+      "preview": "Row 1 | part_id: SP-101 ; part_name: Main Engine Fuel Injector Valve ; system: Propulsion ; supplier_code: SUP-NORDIC ; unit_price_usd: 640.00 ; stock_qty: 8 ; warehouse_port: Rotterdam ; weight_kg: 4.5 ; hazmat: No ; criticality: Critical\nRow 2 | part_id: SP-102 ; part_name: Turbocharger Bearing Gasket Kit ; system: Propulsion ; supplier_code: SUP-NORDIC ; unit_price_usd: 145.00 ; stock_qty: 24 ; warehouse_port: Rotterdam ; weight_kg: 1.2 ; hazmat: No ; criticality: Standard\nRow 3 | part_id: SP-103 ; part_name: Cylinder Liner O-Ring Set ; system: Propulsion ; supplier_code: SUP-NORDIC ; unit_price_usd: 95.00 ; stock_qty: 40 ; warehouse_port: Rotterdam ; weight_kg: 0.8 ; hazmat: No ; critica",
+      "key_terms": [
+        "system",
+        "row",
+        "part_id",
+        "part_name",
+        "supplier_code",
+        "unit_price_usd",
+        "stock_qty",
+        "warehouse_port",
+        "weight_kg",
+        "hazmat",
+        "criticality",
+        "critical"
+      ]
+    }
+  ]
+}

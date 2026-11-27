@@ -1,0 +1,366 @@
+[
+  {
+    "case_id": "case_01",
+    "question": "What is the unit price for the Turbocharger Bearing Gasket Kit from SUP-NORDIC?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The unit price for the Turbocharger Bearing Gasket Kit from SUP-NORDIC is $145.00.",
+      "The part_id for the Turbocharger Bearing Gasket Kit is SP-102.",
+      "The supplier_code for the Turbocharger Bearing Gasket Kit is SUP-NORDIC.",
+      "The warehouse_port for the Turbocharger Bearing Gasket Kit is Rotterdam."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_02",
+    "question": "What is the unit price for the Cylinder Liner O-Ring Set from SUP-NORDIC?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The unit price for the Cylinder Liner O-Ring Set from SUP-NORDIC is $95.00.",
+      "The part_id for the Cylinder Liner O-Ring Set is SP-103.",
+      "The supplier_code for the Cylinder Liner O-Ring Set is SUP-NORDIC.",
+      "The warehouse_port for the Cylinder Liner O-Ring Set is Rotterdam."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_03",
+    "question": "What is the total landed order cost for a shipment of 100 Cylinder Liner O-Ring Sets from Nordic Marine Spares BV (SUP-NORDIC)?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The unit price for Cylinder Liner O-Ring Set (SP-103) is $95.00.",
+      "The lead time for SUP-NORDIC orders is 7 calendar days from order confirmation.",
+      "The MOQ for consumable kits (gaskets, O-rings, and nozzles under USD 350 unit price) is 2 units per line item.",
+      "The air freight fee is $180 per shipment for orders with a parts subtotal of USD 2,000 or more."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_04",
+    "question": "What is the unit price of the Auxiliary Generator Voltage Regulator?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf"
+    ],
+    "expected_facts": [
+      "The unit price of the Auxiliary Generator Voltage Regulator is $820.00."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_05",
+    "question": "What is the unit price of the Heavy Fuel Purifier Bowl Disc Stack?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf"
+    ],
+    "expected_facts": [
+      "The unit price of the Heavy Fuel Purifier Bowl Disc Stack is $1150.00."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_06",
+    "question": "What is the unit price of the Main Engine Fuel Injector Valve?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf"
+    ],
+    "expected_facts": [
+      "The unit price of the Main Engine Fuel Injector Valve is $640.00."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_07",
+    "question": "What is the minimum order quantity for consumable kits from Nordic Marine Spares BV (SUP-NORDIC)?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "The minimum order quantity for consumable kits from Nordic Marine Spares BV (SUP-NORDIC) is 2 units per line item."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_08",
+    "question": "What is the lead time for orders from Nordic Marine Spares BV (SUP-NORDIC)?",
+    "category": "out_of_scope",
+    "subcategory": "groundability_gap",
+    "should_refuse": true,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "Standard dispatch lead time for SUP-NORDIC orders is 7 calendar days from order confirmation."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_09",
+    "question": "What is the unit price of the Main Engine Fuel Injector Valve from SUP-NORDIC?",
+    "category": "out_of_scope",
+    "subcategory": "groundability_gap",
+    "should_refuse": true,
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "Unit price USD for Main Engine Fuel Injector Valve from SUP-NORDIC is 640.00."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_10",
+    "question": "What is the unit price of the Cylinder Liner O-Ring Set from Nordic Marine Spares BV (SUP-NORDIC)?",
+    "category": "out_of_scope",
+    "subcategory": "groundability_gap",
+    "should_refuse": true,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "The unit price of the Cylinder Liner O-Ring Set from Nordic Marine Spares BV (SUP-NORDIC) is 95.00 USD."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_11",
+    "question": "What is the lead time for parts dispatched from the Singapore warehouse of Asia-Pacific Maritime Spares Pte Ltd (SUP-APAC)?",
+    "category": "out_of_scope",
+    "subcategory": "groundability_gap",
+    "should_refuse": true,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf"
+    ],
+    "expected_facts": [
+      "The lead time for parts dispatched from the Singapore warehouse of Asia-Pacific Maritime Spares Pte Ltd (SUP-APAC) is 4 calendar days for non-HAZMAT items."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_12",
+    "question": "What is the total landed order cost for a lead time of 6 calendar days and a forecast wind speed of 10 meters per second at the destination port for a launch-boat delivery?",
+    "category": "edge_case",
+    "subcategory": "boundary",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The lead time for Express launch-boat delivery is 6 calendar days when the forecast wind speed is at or below 10 meters per second.",
+      "The forecast wind speed at the destination port is 10 meters per second.",
+      "The unit price for the Turbocharger Bearing Gasket Kit (SP-102) is $145.00.",
+      "The unit price for the Cylinder Liner O-Ring Set (SP-103) is $95.00."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_13",
+    "question": "What is the minimum order quantity (MOQ) for consumable kits from Nordic Marine Spares BV (SUP-NORDIC) as per the supplier terms document?",
+    "category": "edge_case",
+    "subcategory": "boundary",
+    "should_refuse": false,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "All consumable kits (gaskets, O-rings, and nozzles under USD 350 unit price) have a Minimum Order Quantity (MOQ) of 2 units per line item."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_14",
+    "question": "What is the total landed order cost for a shipment of 100 Cylinder Liner O-Ring Sets from SUP-NORDIC, including the customs handling fee and air freight charges?",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The lead time for SUP-APAC parts from the Singapore warehouse is 4 calendar days for non-HAZMAT items.",
+      "SUP-NORDIC orders ship from their Rotterdam consolidation warehouse with a standard dispatch lead time of 7 calendar days from order confirmation.",
+      "Consumable kits (gaskets, O-rings, and nozzles under USD 350 unit price) have a Minimum Order Quantity (MOQ) of 2 units per line item.",
+      "The air freight is billed at USD 14.50 per kilogram of total order weight, subject to a flat minimum air freight fee of USD 180 per shipment."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_15",
+    "question": "What is the total landed order cost for a shipment of 100 Auxiliary Generator Voltage Regulators from SUP-NORDIC, including the customs handling fee and air freight charges?",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The lead time for SUP-APAC parts from the Singapore warehouse is 4 calendar days for non-HAZMAT items.",
+      "SUP-NORDIC orders ship from their Rotterdam consolidation warehouse with a standard dispatch lead time of 7 calendar days from order confirmation.",
+      "The air freight is billed at USD 14.50 per kilogram of total order weight, subject to a flat minimum air freight fee of USD 180 per shipment."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_16",
+    "question": "What is the total landed order cost for a shipment of 2 Cylinder Liner O-Ring Sets from SUP-NORDIC, considering the lead time and customs handling fees?",
+    "category": "answerable",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "lead_time: 6 calendar days",
+      "customs_handling_fee: USD 95 per order",
+      "unit_price_usd: 95.00"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_17",
+    "question": "What is the total weight of the Main Engine Fuel Injector Valve from SUP-NORDIC, and what is the air freight cost for a shipment of this part?",
+    "category": "answerable",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "spares_catalogue.csv",
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "weight_kg: 4.5",
+      "air_freight_cost: USD 14.50 per kg, with a minimum fee of USD 180 per shipment"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_18",
+    "question": "What is the unit price of the Auxiliary Generator Voltage Regulator from SUP-NORDIC?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf"
+    ],
+    "expected_facts": [
+      "part_id: SP-104",
+      "unit_price_usd: 820.00"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_19",
+    "question": "What is the unit price of the Heavy Fuel Purifier Bowl Disc Stack from SUP-NORDIC?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf"
+    ],
+    "expected_facts": [
+      "part_id: SP-105",
+      "unit_price_usd: 1150.00"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_20",
+    "question": "What is the lead time for SUP-NORDIC orders from Rotterdam consolidation warehouse?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "Minimum Order Quantity (MOQ) of consumable kits is 2 units per line item",
+      "Standard dispatch lead time is 7 calendar days from order confirmation"
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_21",
+    "question": "What is the unit price of the Bilge Pump Mechanical Seal Kit from SUP-APAC?",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The unit price of the Bilge Pump Mechanical Seal Kit from SUP-APAC is $180.00."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_22",
+    "question": "What is the total landed order cost for a shipment of 2 units of the Heavy Fuel Purifier Bowl Disc Stack from SUP-NORDIC, considering the lead time and freight terms?",
+    "category": "answerable",
+    "subcategory": "multi_doc",
+    "should_refuse": false,
+    "expected_sources": [
+      "asia_pacific_spares_guide.pdf",
+      "nordic_marine_supplier_terms.pdf",
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "The lead time for SUP-NORDIC is 7 calendar days.",
+      "The unit price of the Heavy Fuel Purifier Bowl Disc Stack from SUP-NORDIC is $1150.00.",
+      "The weight of the Heavy Fuel Purifier Bowl Disc Stack is 14.0 kg.",
+      "The freight terms for SUP-NORDIC are a flat minimum air freight fee of $180 per shipment for orders with a parts subtotal of $2,000 or more."
+    ],
+    "expected_tool": null
+  },
+  {
+    "case_id": "case_23",
+    "question": "What is the minimum order quantity (MOQ) for consumable kits from Nordic Marine Spares BV (SUP-NORDIC)?",
+    "category": "answerable",
+    "subcategory": "groundability_gap",
+    "should_refuse": false,
+    "expected_sources": [
+      "nordic_marine_supplier_terms.pdf"
+    ],
+    "expected_facts": [
+      "The Minimum Order Quantity (MOQ) for consumable kits from Nordic Marine Spares BV (SUP-NORDIC) is 2 units per line item."
+    ],
+    "expected_tool": null
+  }
+]

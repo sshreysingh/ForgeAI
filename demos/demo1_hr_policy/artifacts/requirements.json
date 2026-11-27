@@ -1,0 +1,61 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for our shore staff — including leave entitlements, hybrid and remote work eligibility, business travel expense limits, and annual performance bonus tiers — strictly based on our official HR handbook PDFs.",
+  "agent_name": "HR Policy Assistant",
+  "scope": "Answers HR policy questions for shore staff based on official HR handbook PDFs, including leave entitlements, hybrid and remote work eligibility, and business travel expense limits.",
+  "audience": "Shore staff",
+  "tone": "Concise and professional",
+  "must_answer_topics": [
+    "leave entitlements",
+    "hybrid and remote work eligibility",
+    "business travel expense limits"
+  ],
+  "must_refuse_topics": [
+    "Unsupported request (Answers HR policy questions for shore staff based on official HR handbook PDFs, including annual performance bonus tiers.): Annual performance bonus tiers are not explicitly mentioned in the provided documents",
+    "Unsupported request (annual performance bonus tiers): Deterministic corpus scan found insufficient matches (0/2) for brief terms (performance, bonus) across all 3 document(s)."
+  ],
+  "requested_capabilities": [
+    "annual performance bonus tiers"
+  ],
+  "clarifying_qa": [
+    {
+      "question": "What specific HR policy questions do you expect the assistant to answer for shore staff, and are there any edge cases you would like the assistant to handle, such as staff who have been with the company for less than 90 days or those who are on probation?",
+      "answer": "Unattended mode: strictly follow what is explicitly supported in the provided documents, keep tone concise and professional, and refuse unsupported requests."
+    },
+    {
+      "question": "The documents provided cover leave entitlements, hybrid and remote work eligibility, and business travel expense limits. Are there any additional HR policies or guidelines that you would like the assistant to be able to reference, or are there specific areas you would like the assistant to prioritize in the documents?",
+      "answer": "Unattended mode: strictly follow what is explicitly supported in the provided documents, keep tone concise and professional, and refuse unsupported requests."
+    },
+    {
+      "question": "The documents do not explicitly mention the annual performance bonus tiers. Do you have any specific information or guidelines regarding these tiers, or should the assistant use a default or industry-standard approach?",
+      "answer": "Unattended mode: strictly follow what is explicitly supported in the provided documents, keep tone concise and professional, and refuse unsupported requests."
+    },
+    {
+      "question": "The documents are strictly based on our official HR handbook PDFs. Are there any specific sections or subsections within the PDFs that you would like the assistant to focus on, or should the assistant cover all relevant sections?",
+      "answer": "Unattended mode: strictly follow what is explicitly supported in the provided documents, keep tone concise and professional, and refuse unsupported requests."
+    },
+    {
+      "question": "The assistant should strictly follow the HR handbook PDFs. Are there any specific sections or subsections within the PDFs that you would like the assistant to avoid or not cover, such as those related to specific departments or roles?",
+      "answer": "Unattended mode: strictly follow what is explicitly supported in the provided documents, keep tone concise and professional, and refuse unsupported requests."
+    }
+  ],
+  "groundability": {
+    "severity": "partial_gap",
+    "supported_claims": [
+      {
+        "claim": "Answers HR policy questions for shore staff based on official HR handbook PDFs, including leave entitlements, hybrid and remote work eligibility, and business travel expense limits.",
+        "evidence_source": "shore_leave_policy.pdf, hybrid_and_workplace_policy.pdf, business_travel_and_expenses.pdf"
+      }
+    ],
+    "unsupported_gaps": [
+      {
+        "claim": "Answers HR policy questions for shore staff based on official HR handbook PDFs, including annual performance bonus tiers.",
+        "reason": "Annual performance bonus tiers are not explicitly mentioned in the provided documents"
+      },
+      {
+        "claim": "annual performance bonus tiers",
+        "reason": "Deterministic corpus scan found insufficient matches (0/2) for brief terms (performance, bonus) across all 3 document(s)."
+      }
+    ],
+    "guard_notes": "The assistant strictly follows the provided HR handbook PDFs and does not invent support for annual performance bonus tiers, as they are not explicitly mentioned in the documents. Flagged 2 unsupported gap(s) and added them to must_refuse_topics."
+  }
+}

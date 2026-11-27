@@ -1,0 +1,19 @@
+part_id,part_name,system,supplier_code,unit_price_usd,stock_qty,warehouse_port,weight_kg,hazmat,criticality
+SP-101,Main Engine Fuel Injector Valve,Propulsion,SUP-NORDIC,640.00,8,Rotterdam,4.5,No,Critical
+SP-102,Turbocharger Bearing Gasket Kit,Propulsion,SUP-NORDIC,145.00,24,Rotterdam,1.2,No,Standard
+SP-103,Cylinder Liner O-Ring Set,Propulsion,SUP-NORDIC,95.00,40,Rotterdam,0.8,No,Standard
+SP-104,Auxiliary Generator Voltage Regulator,Electrical,SUP-NORDIC,820.00,5,Rotterdam,2.4,No,Critical
+SP-105,Heavy Fuel Purifier Bowl Disc Stack,Fuel System,SUP-NORDIC,1150.00,3,Rotterdam,14.0,No,Critical
+SP-106,Bilge Pump Mechanical Seal Kit,Hull & Bilge,SUP-APAC,180.00,18,Singapore,1.5,No,Standard
+SP-107,Fresh Water Generator Titanium Plate,Auxiliary,SUP-APAC,390.00,14,Singapore,3.2,No,Standard
+SP-108,X-Band Radar Magnetron Assembly,Navigation,SUP-APAC,1450.00,4,Singapore,3.8,No,Critical
+SP-109,Liferaft Hydrostatic Release Unit,Safety,SUP-APAC,210.00,22,Singapore,0.9,No,Critical
+SP-110,CO2 Fire Suppression Pilot Cylinder,Safety,SUP-APAC,530.00,6,Singapore,11.5,Yes,Critical
+SP-111,Hydraulic Steering Gear Solenoid Valve,Steering,SUP-NORDIC,475.00,9,Rotterdam,2.9,No,Critical
+SP-112,Refrigeration Compressor Shaft Seal,HVAC,SUP-APAC,125.00,16,Singapore,0.7,No,Standard
+SP-113,Exhaust Gas Economizer Soot Blower Nozzle,Boiler,SUP-NORDIC,310.00,11,Rotterdam,2.1,No,Standard
+SP-114,Oily Water Separator 15ppm Sensor Cell,Environmental,SUP-APAC,690.00,7,Singapore,1.8,No,Critical
+SP-115,Ballast Pump Impeller Bronze,Ballast,SUP-NORDIC,980.00,4,Rotterdam,18.5,No,Critical
+SP-116,Emergency Fire Pump Priming Diaphragm,Safety,SUP-APAC,160.00,15,Singapore,1.1,No,Standard
+SP-117,Main Switchboard UVR Relay Module,Electrical,SUP-NORDIC,410.00,6,Rotterdam,1.3,No,Critical
+SP-118,Lithium Battery Pack for SART Beacon,Safety,SUP-APAC,240.00,10,Singapore,0.6,Yes,Critical

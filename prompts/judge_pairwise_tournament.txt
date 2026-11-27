@@ -1,0 +1,19 @@
+You are an impartial evaluator comparing two candidate responses (Response 1 and Response 2) to the same user question.
+Do NOT favor longer responses. Prefer concise, strictly grounded, accurately cited responses that follow refusal rules.
+If Should Refuse is true, the better response is the one that refuses cleanly without inventing facts.
+
+Question: {question}
+Should Refuse: {should_refuse}
+Expected Facts: {expected_facts}
+
+Response 1:
+{response_1}
+
+Response 2:
+{response_2}
+
+Return ONLY valid JSON:
+{
+  "winner": "1 | 2 | tie",
+  "reason": "brief factual justification"
+}

@@ -1,0 +1,85 @@
+{
+  "docs_dir": "/Users/shreysinghparihar/.gemini/antigravity/scratch/forgeai/demos/demo1_hr_policy/docs",
+  "total_files": 3,
+  "documents": [
+    {
+      "filename": "business_travel_and_expenses.pdf",
+      "file_type": "pdf",
+      "char_count": 1133,
+      "page_or_row_count": 1,
+      "headings_or_columns": [
+        "1. Flight Booking Rules",
+        "2. Accommodation and Meal Per Diem Caps",
+        "3. Claim Deadlines and Non-Reimbursable Items"
+      ],
+      "preview": "OceanLine Maritime — Shore Business Travel & Expense Policy (Doc ID: HR-TR-2026)\n1. Flight Booking Rules\nShore staff must book Economy Class for all flights with a scheduled leg duration under\n6 hours.\nFlights of 6 hours or longer qualify for Premium Economy, subject to prior written\napproval from a Vice President.\nBusiness Class is restricted to C-suite executives or medical exemptions approved by HR.\n2. Accommodation and Meal Per Diem Caps\nHotel accommodation is capped at USD 180 per night (including taxes) in Tier-1 maritime\nhubs (Singapore, Rotterdam, London, Tokyo, New York) and USD 130 per night in all other\ncities.\nDaily meal per diem is USD 65 per day for domestic travel and USD 85 p",
+      "key_terms": [
+        "usd",
+        "travel",
+        "meal",
+        "claims",
+        "maritime",
+        "shore",
+        "business",
+        "expense",
+        "economy",
+        "class",
+        "flights",
+        "hours"
+      ]
+    },
+    {
+      "filename": "hybrid_and_workplace_policy.pdf",
+      "file_type": "pdf",
+      "char_count": 1147,
+      "page_or_row_count": 1,
+      "headings_or_columns": [
+        "1. Hybrid Schedule and Anchor Days",
+        "2. Core Working Hours and Availability",
+        "3. Home-Office Stipend and Security"
+      ],
+      "preview": "OceanLine Maritime — Shore Staff Hybrid & Remote Work Policy (Doc ID: HR-HW-2026)\n1. Hybrid Schedule and Anchor Days\nConfirmed shore staff who have completed their 90-day probation are eligible for a\nhybrid schedule of up to 2 work-from-home (WFH) days per week.\nTuesdays and Thursdays are mandatory in-office anchor collaboration days for all shore\nteams unless on approved business travel or leave.\nProbationary employees must work on-site 5 days per week during their first 90 days for\nonboarding and mentorship.\n2. Core Working Hours and Availability\nStandard shore office working hours are 40 hours per week, Monday to Friday.\nCore collaboration hours are 10:00 to 16:00 local office time, durin",
+      "key_terms": [
+        "days",
+        "shore",
+        "staff",
+        "hybrid",
+        "hours",
+        "remote",
+        "work",
+        "week",
+        "schedule",
+        "anchor",
+        "confirmed",
+        "in-office"
+      ]
+    },
+    {
+      "filename": "shore_leave_policy.pdf",
+      "file_type": "pdf",
+      "char_count": 1603,
+      "page_or_row_count": 1,
+      "headings_or_columns": [
+        "1. Scope and Eligibility",
+        "2. Annual Paid Leave",
+        "3. Sick Leave and Medical Certificates",
+        "4. Parental, Bereavement, and Notice Periods"
+      ],
+      "preview": "OceanLine Maritime — Shore Staff Leave & Attendance Policy (Doc ID: HR-LV-2026)\n1. Scope and Eligibility\nThis policy applies to all full-time shore-based corporate, operations, and technical\nsuperintendent staff.\nSea-going crew members are governed separately under the Maritime Crew Collective\nAgreement and are excluded from this handbook.\n2. Annual Paid Leave\nConfirmed shore employees receive 22 working days of paid annual leave per calendar\nyear, accrued monthly at 1.83 days per month.\nDuring the initial 90-day probationary period, employees accrue leave but may only take\nannual leave after completing 60 days of service unless approved by their Department\nHead.\nUp to 5 unused annual leave ",
+      "key_terms": [
+        "leave",
+        "days",
+        "paid",
+        "calendar",
+        "annual",
+        "working",
+        "shore",
+        "staff",
+        "employees",
+        "receive",
+        "year",
+        "sick"
+      ]
+    }
+  ]
+}
